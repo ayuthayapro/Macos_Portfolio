@@ -16,6 +16,7 @@ const App = () => {
 
             <Terminal />
             <SafariWindow />
+
             <ContactWindow />
             <ResumeWindow />
         </main>
